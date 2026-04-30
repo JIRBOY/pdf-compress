@@ -1,0 +1,10 @@
+# PDF 压缩优化技能依赖
+# 安装: pip install -r requirements.txt
+
+# 必需
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+rich>=13.0.0
+
+# OCR 必需（处理扫描件时）
+rapidocr-onnxruntime>=1.2.0
